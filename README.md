@@ -2,7 +2,7 @@
 
 ## Next-Generation Molecular Discovery Through Information-Geometric Ligand Design
 
-**Version 2.1 | August 2026**
+**August 2026**
 
 **ERI Labs | Jersey City, New Jersey**
 
